@@ -1,0 +1,117 @@
+{
+  "skills": {
+    "animate": {
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "computedHash": "c622e29fa956aea703dc4e2b8726d9a017d438beb284a60bc3fdb2540c602102",
+      "installMode": "copy",
+      "skillPath": "skills/animate/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "emil-design-eng": {
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "computedHash": "e1b377ccde1d32743d1d3f7d8626629deb8055c9114d180c184697928cc66cc6",
+      "installMode": "copy",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "71cac9f3874b3fcd0082a3f3db7ce63db87feafd",
+      "computedHash": "e096e0563684970eba6a7a29d9f6801d03f0d7fe4ce5e938befb21256394f72c",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/frontend-design/SKILL.md",
+      "source": "vercel-labs/open-agents",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "e94539ca3ec46669e6aa97a955a09f9e7594c4ba",
+      "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "improve-animations": {
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "computedHash": "5c33add82a79754bec0d7ee3376525e24e77b34575d5ae29d0c204f730356eab",
+      "installMode": "copy",
+      "skillPath": "skills/improve-animations/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "mobile-native": {
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "computedHash": "2f55a258f185314d585cb6a3514a66c15e9cfc8cd45c936284c4fb7374603d7e",
+      "installMode": "copy",
+      "skillPath": "skills/mobile-native/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "playwright-skill": {
+      "commit": "4de0019109da789611755d172270012cb3eabc4d",
+      "computedHash": "cb14d2289581ff2444378b9d9e4206f2e7b59e9f37c841a8d9f5eea95fc708e1",
+      "installMode": "copy",
+      "skillPath": "skills/playwright-skill/SKILL.md",
+      "source": "agent-skills-hub/agent-skills-hub",
+      "sourceType": "github"
+    },
+    "review-animations": {
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "computedHash": "50f1de2394b88bb3433eca1e30da6866a4e310963d872a66af20ca77fd77f07d",
+      "installMode": "copy",
+      "skillPath": "skills/review-animations/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "threejs-debugging": {
+      "commit": "84f9bcb4bea1f7a28d57fe7f0af78f7f9c3dc467",
+      "computedHash": "29d5c05f028411a82c75a8d3f797efc00b1d7446833568741608ebdce6de521f",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-debugging/SKILL.md",
+      "source": "cesartevisual/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-performance": {
+      "commit": "84f9bcb4bea1f7a28d57fe7f0af78f7f9c3dc467",
+      "computedHash": "063ea29b3ada42b145a2934562a028900cf97dcc08b1b98767561c85de0d6259",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-performance/SKILL.md",
+      "source": "cesartevisual/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-r3f": {
+      "commit": "84f9bcb4bea1f7a28d57fe7f0af78f7f9c3dc467",
+      "computedHash": "4eca6f00838a79b0ae6a836d189506bfc1ccef733d71cfd34dafea340fc81a95",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-r3f/SKILL.md",
+      "source": "cesartevisual/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-shaders": {
+      "commit": "84f9bcb4bea1f7a28d57fe7f0af78f7f9c3dc467",
+      "computedHash": "0fbfc72b4ac3e5f23da14a375e1e3feec4825749bc914ea26c110ef5ea626b1a",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-shaders/SKILL.md",
+      "source": "cesartevisual/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-web": {
+      "commit": "84f9bcb4bea1f7a28d57fe7f0af78f7f9c3dc467",
+      "computedHash": "7ab2ca41ad3e2153904f5ded6761dca148f97b0f715f05737cef5f13d8c5fe86",
+      "installMode": "copy",
+      "skillPath": "skills/threejs-web/SKILL.md",
+      "source": "cesartevisual/threejs-skills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299",
+      "installMode": "copy",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

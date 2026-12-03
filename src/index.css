@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Michroma", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-thvizn-obsidian: #05070b;
+  --color-thvizn-abyss: #090d16;
+  --color-thvizn-stage: #0c121d;
+  --color-thvizn-slate: #131b2b;
+  --color-thvizn-mist: #dce8f8;
+  --color-thvizn-ice: #8aa4c8;
+  --color-thvizn-red: #ff2c2c;
+  --color-thvizn-red-dark: #d91e1e;
+}
+
+:root {
+  --bg-page: #05070b;
+  --bg-surface: #090d16;
+  --bg-card: #0c121d;
+  --bg-elevated: #111928;
+  --text-primary: #f4f7fa;
+  --text-secondary: #b4c0d0;
+  --text-muted: #7b889c;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.28);
+  --accent-brand: #ff2c2c;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --nav-height-desktop: 68px;
+  --nav-height-mobile: 58px;
+  --announcement-height: 32px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background-color: var(--bg-page);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  ::selection {
+    background-color: #ff2c2c;
+    color: #ffffff;
+  }
+}
+
+.font-extended {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom slim scrollbar matching dark obsidian theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #05070b;
+}
+::-webkit-scrollbar-thumb {
+  background: #232c3d;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #394660;
+}
+
+/* Prevent iOS Safari input auto-zoom on coarse touchscreens */
+@media (pointer: coarse) {
+  input:not([type="range"]),
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+/* Gate hover zoom transitions strictly to hover-capable fine pointers */
+@media (hover: hover) and (pointer: fine) {
+  .hover-lift {
+    transition: transform 240ms var(--ease-out), border-color 200ms ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* Interactive tactile press scale */
+.press-feedback {
+  transition: transform 120ms var(--ease-out), background-color 150ms ease, border-color 150ms ease;
+}
+.press-feedback:active {
+  transform: scale(0.97);
+}
+
+/* Studio overhead spotlight vignette for product containers */
+.studio-spotlight {
+  background: radial-gradient(
+    75% 75% at 50% 34%,
+    rgba(138, 164, 200, 0.2) 0%,
+    rgba(17, 25, 40, 0.65) 55%,
+    #06090f 100%
+  );
+}
+
+/* Smooth announcement marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+@media (hover: hover) {
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
